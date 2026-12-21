@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+Server/data/
+Demo/
+.vscode/
+*.key
+*.pfx
+*.p12
+*.pem
